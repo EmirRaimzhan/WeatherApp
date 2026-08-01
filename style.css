@@ -1,0 +1,26 @@
+body {
+    background-image: url(https://images.unsplash.com/vector-1739465030640-dc71c104683c?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#container {
+   margin-left: 40%;
+   font-size: 33px;
+}   
+
+
+#guess {
+    font-size: 30px;
+    border-radius: 7px;
+    color: crimson;
+}
+
+#when-where {
+    color: crimson;
+}
+
+#now {
+    color: crimson;
+}
